@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js theme-dark page-software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>软件开发 · 光点 GUANGDIAN｜个人网页开发</title>
+<meta name="description" content="一个人完成软件开发的全链路：Windows 桌面客户端、云端账号与计费、管理端、官网与下载页。光点（GUANGDIAN）AI 生图工作台是正在运行的例子，申请制开放。">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-pineapple.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
+<script>document.documentElement.classList.remove('no-js');
+document.documentElement.classList.add('js');
+setTimeout(function () {
+  if (!window.__siteReady) document.documentElement.classList.remove('js');
+}, 4000);</script>
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/software.css?v=20261129j">
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<nav class="site-nav site-nav--bar" aria-label="主导航">
+  <div class="site-nav__inner">
+    <a class="site-nav__home" href="index.html">首页</a>
+    <button class="nav-toggle" type="button"
+            aria-expanded="false" aria-controls="nav-list" aria-label="打开菜单">
+      <span class="nav-toggle__bar"></span>
+    </button>
+    <ul class="site-nav__list" id="nav-list">
+        <li><a class="site-nav__link" href="design.html">平面设计</a></li>
+        <li><a class="site-nav__link" href="ai-video.html">AI视频</a></li>
+        <li><a class="site-nav__link" href="game.html">小游戏开发</a></li>
+        <li><a class="site-nav__link" href="web.html">网页开发</a></li>
+        <li><a class="site-nav__link" aria-current="page" href="software.html">软件开发</a></li>
+        <li><a class="site-nav__link" href="llm.html">大模型部署</a></li>
+        <li><a class="site-nav__link" href="culture.html">文学馆</a></li>
+</ul>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- ====================================================================
+       首屏
+       ==================================================================== -->
+  <section class="sd-hero" id="sd-top">
+    <div class="sd-hero__art reveal">
+      <img class="sd-hero__gd"
+           src="assets/img/software/hero-gd.webp?v=20261127f"
+           srcset="assets/img/software/hero-gd-1280.webp?v=20261127f 1280w,
+                   assets/img/software/hero-gd.webp?v=20261127f 2344w"
+           sizes="(max-width: 1400px) 100vw, 1360px"
+           width="2344" height="1132"
+           alt="巨大的 GD 渐变字，前面是一台显示光点界面的笔记本"
+           fetchpriority="high" decoding="async">
+    </div>
+
+    <div class="sd-wrap sd-hero__copy">
+      <div class="sd-hero__lead">
+        <p class="sd-eyebrow reveal">Guang Dian · 光点</p>
+        <h1 class="sd-hero__title reveal"><span class="sd-shine">谁说AI不能开发软件？</span></h1>
+        <p class="sd-hero__sub">什么年代了？还在手搓代码？现在只要你看得懂就行</p>
+      </div>
+      <div class="sd-hero__cta reveal">
+        <a class="sd-hero__more" href="#sd-viewer">看看它能做什么</a>
+        <a class="sd-hero__buy" href="http://8.163.7.6/guangdian/" target="_blank" rel="noopener">
+          前往官网
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       亮点展开看：视频 + 四块能力
+       ==================================================================== -->
+  <section class="sd-viewer" id="sd-viewer">
+    <div class="sd-wrap">
+      <div class="sd-viewer__group reveal">
+      <header class="sd-viewer__head">
+        <h2 class="sd-viewer__title">我开发的软件，点击下方展开看看</h2>
+      </header>
+
+      <div class="sd-panel">
+        <div class="sd-panel__side">
+          <div class="sd-panel__content">
+
+            <div class="sd-panel__list" role="group" aria-label="光点功能">
+              <button class="sd-chip" type="button" data-view="0" aria-label="总览" aria-pressed="false">
+                <span class="sd-chip__icon" aria-hidden="true"></span>
+                <span class="sd-chip__label">总览</span>
+                <span class="sd-chip__detail">30 秒，从一句描述到一张成品。</span>
+              </button>
+              <button class="sd-chip" type="button" data-view="1" aria-label="生图工作台" aria-pressed="false">
+                <span class="sd-chip__icon" aria-hidden="true"></span>
+                <span class="sd-chip__label">生图工作台</span>
+                <span class="sd-chip__detail">两张同时开工，比例、清晰度和张数跟着模型自动适配。</span>
+              </button>
+              <button class="sd-chip" type="button" data-view="2" aria-label="局部改图" aria-pressed="false">
+                <span class="sd-chip__icon" aria-hidden="true"></span>
+                <span class="sd-chip__label">局部改图</span>
+                <span class="sd-chip__detail">框选一块区域，只重绘框内，没框到的地方原样保留。</span>
+              </button>
+              <button class="sd-chip" type="button" data-view="3" aria-label="Agent 导演" aria-pressed="false">
+                <span class="sd-chip__icon" aria-hidden="true"></span>
+                <span class="sd-chip__label">Agent 导演</span>
+                <span class="sd-chip__detail">先把想法聊成专业提示词，再交给模型出图。</span>
+              </button>
+              <button class="sd-chip" type="button" data-view="4" aria-label="我的资产" aria-pressed="false">
+                <span class="sd-chip__icon" aria-hidden="true"></span>
+                <span class="sd-chip__label">我的资产</span>
+                <span class="sd-chip__detail">生成图、参考图和参数都保存在本地，随时复用。</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="sd-panel__stage">
+          <div class="sd-viewer__screen">
+            <video class="sd-media is-on" data-media="0"
+                   poster="assets/img/software/clip-overview.webp?v=20261129e"
+                   width="1440" height="900" muted playsinline preload="metadata"
+                   aria-label="光点总览：一句描述，多个模型出图">
+              <source src="assets/video/software/clip-overview.mp4?v=20261129g" type="video/mp4">
+            </video>
+            <video class="sd-media" data-media="1"
+                   poster="assets/img/software/clip-generate.webp?v=20261128c"
+                   width="1440" height="900" muted loop playsinline preload="metadata"
+                   aria-label="光点生图工作台：两张同时开工">
+              <source src="assets/video/software/clip-generate.mp4?v=20261128c" type="video/mp4">
+            </video>
+            <video class="sd-media" data-media="2"
+                   poster="assets/img/software/clip-inpaint.webp?v=20261128c"
+                   width="1440" height="900" muted loop playsinline preload="metadata"
+                   aria-label="光点局部改图：框选区域后只重绘框内">
+              <source src="assets/video/software/clip-inpaint.mp4?v=20261128c" type="video/mp4">
+            </video>
+            <video class="sd-media" data-media="3"
+                   poster="assets/img/software/clip-agent.webp?v=20261129d"
+                   width="1440" height="900" muted loop playsinline preload="metadata"
+                   aria-label="光点 Agent 导演：先把想法聊成提示词，确认后直接出图">
+              <source src="assets/video/software/clip-agent.mp4?v=20261129d" type="video/mp4">
+            </video>
+            <video class="sd-media" data-media="4"
+                   poster="assets/img/software/clip-assets.webp?v=20261129d"
+                   width="1440" height="900" muted loop playsinline preload="metadata"
+                   aria-label="光点我的资产：生成图集中管理，点开可逐张查看大图">
+              <source src="assets/video/software/clip-assets.mp4?v=20261129d" type="video/mp4">
+            </video>
+
+            <!-- 总览放完后，画面淡入并定格在这张生成图上 -->
+            <img class="sd-endimg" src="assets/img/software/overview-end.webp?v=20261129f"
+                 width="1440" height="810" alt="" aria-hidden="true" decoding="async">
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       光点出品
+       ==================================================================== -->
+  <section class="sd-works" aria-labelledby="sd-works-title">
+    <div class="sd-wrap">
+      <header class="sd-sec-head">
+        <p class="sd-eyebrow reveal">光点出品</p>
+        <h2 class="sd-h2 reveal" id="sd-works-title">多个模型出图，<br><span class="sd-dim">涵盖你需要的任何风格</span></h2>
+        <p class="sd-lead reveal">GPT Gemini Seedream 各种模型随心用，无需魔法轻松使用</p>
+      </header>
+
+      <div class="sd-works__grid">
+        <figure class="reveal">
+          <img src="assets/img/software/work-02.webp" width="1200" height="675"
+               alt="光点生成的作品：水上曲线" loading="lazy" decoding="async">
+          <figcaption><span>水上曲线</span><em>光点生成</em></figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/img/software/work-05.webp" width="1200" height="675"
+               alt="光点生成的作品：春日烘焙" loading="lazy" decoding="async">
+          <figcaption><span>春日烘焙</span><em>光点生成</em></figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/img/software/work-08.webp" width="1200" height="675"
+               alt="光点生成的作品：荒漠巨龙" loading="lazy" decoding="async">
+          <figcaption><span>荒漠巨龙</span><em>光点生成</em></figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/img/software/work-12.webp" width="1200" height="675"
+               alt="光点生成的作品：晶羽少女" loading="lazy" decoding="async">
+          <figcaption><span>晶羽少女</span><em>光点生成</em></figcaption>
+        </figure>
+      </div>
+
+      <p class="sd-works__more reveal">
+        <a class="sd-textlink" href="http://8.163.7.6/guangdian/" target="_blank" rel="noopener">
+          去官网看更多作品 <span aria-hidden="true">↗</span>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       数据
+       ==================================================================== -->
+  <section class="sd-stats" aria-label="光点数据">
+    <div class="sd-wrap sd-stats__grid">
+      <div class="sd-stat reveal"><b>2 张</b><span>一次并发生成</span></div>
+      <div class="sd-stat reveal"><b>3 种</b><span>创作模式</span></div>
+      <div class="sd-stat reveal"><b>6+</b><span>模型通道</span></div>
+      <div class="sd-stat reveal"><b>100%</b><span>作品本地保存</span></div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       一条龙能力
+       ==================================================================== -->
+  <section class="sd-ability" id="sd-ability">
+    <div class="sd-wrap">
+      <header class="sd-sec-head">
+        <p class="sd-eyebrow reveal">从想法到上线</p>
+        <h2 class="sd-h2 reveal">软件、云端、官网，<br><span class="sd-dim">我都跑通了</span></h2>
+        <p class="sd-lead reveal">不是只写一个页面，而是把软件从想法做到别人能下载、能注册、能用的完整形态。</p>
+      </header>
+
+      <ul class="sd-cards">
+        <li class="sd-card reveal">
+          <span class="sd-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </span>
+          <h3>桌面客户端</h3>
+          <p>Electron + React + Fastify，一个窗口跑完整工作流；生图、改图、Agent 和资产都在里面。</p>
+        </li>
+        <li class="sd-card reveal">
+          <span class="sd-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1 .3 8.5H7Z"/></svg>
+          </span>
+          <h3>云端账号与计费</h3>
+          <p>邮箱注册、设备绑定、余额与用量、权限校验；模型密钥只留在服务器，不进客户端安装包。</p>
+        </li>
+        <li class="sd-card reveal">
+          <span class="sd-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+          </span>
+          <h3>管理端</h3>
+          <p>用户审批、额度调整、公告与模型状态，一个便携管理工具全部管住。</p>
+        </li>
+        <li class="sd-card reveal">
+          <span class="sd-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9Z"/></svg>
+          </span>
+          <h3>官网与下载页</h3>
+          <p>产品介绍、功能演示、下载须知、版本更新页，视觉和信息结构一起做。</p>
+        </li>
+        <li class="sd-card reveal">
+          <span class="sd-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg>
+          </span>
+          <h3>安装与更新</h3>
+          <p>Windows 安装包、卸载与覆盖升级；官网下载页和版本号一起维护，发版流程自己跑通。</p>
+        </li>
+        <li class="sd-card reveal">
+          <span class="sd-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+          </span>
+          <h3>部署与运维</h3>
+          <p>Docker Compose、Nginx、HTTPS、日志与安全加固（fail2ban、限速），上线后持续维护。</p>
+        </li>
+      </ul>
+
+      <div class="sd-flow reveal" aria-label="开发流程">
+        <span>想法</span><i aria-hidden="true">→</i>
+        <span>客户端</span><i aria-hidden="true">→</i>
+        <span>云端服务</span><i aria-hidden="true">→</i>
+        <span>官网 / 下载</span><i aria-hidden="true">→</i>
+        <span>交付与维护</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       申请制（浅色通版）
+       ==================================================================== -->
+  <section class="sd-access" id="sd-access">
+    <div class="sd-wrap">
+      <p class="sd-eyebrow sd-eyebrow--dark reveal">申请制 · 暂不上架</p>
+      <h2 class="sd-access__title reveal">注意事项</h2>
+
+      <div class="sd-access__grid">
+        <div class="sd-access__copy reveal">
+          <p>光点由我个人开发，用于展示个人能力，<strong>暂不规划上架</strong>应用商店，所以不公开注册，<strong>仅开放给申请通过的用户</strong>。想用的话，去官网下载，用邮箱提交申请，再联系我开通权限。</p>
+          <div class="sd-access__acts">
+            <a class="sd-pill sd-pill--dark" href="http://8.163.7.6/guangdian/" target="_blank" rel="noopener">
+              前往官网下载 <span class="sd-pill__arrow" aria-hidden="true">↗</span>
+            </a>
+            <button class="sd-pill sd-pill--line" type="button" data-copy-email="2235126059@qq.com"
+                    aria-label="复制邮箱 2235126059@qq.com">复制邮箱 · 申请权限</button>
+          </div>
+          <p class="sd-access__note">官网 http://8.163.7.6/guangdian/ 也是我开发和维护的。软件与作品仅用于个人能力展示与交流，不可商用，也请勿用于违法用途。</p>
+        </div>
+
+        <ol class="sd-steps3 reveal">
+          <li>
+            <span class="sd-steps3__no">01</span>
+            <div><b>去官网下载</b><p>下载 Windows 安装包，读完使用须知再继续。</p></div>
+          </li>
+          <li>
+            <span class="sd-steps3__no">02</span>
+            <div><b>用邮箱注册</b><p>在客户端里填邮箱、昵称和密码，提交申请。</p></div>
+          </li>
+          <li>
+            <span class="sd-steps3__no">03</span>
+            <div><b>联系我开通</b><p>我审批通过后，同一邮箱就能登录使用。</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       技术规格
+       ==================================================================== -->
+  <section class="sd-spec" id="sd-spec">
+    <div class="sd-wrap">
+      <header class="sd-sec-head">
+        <p class="sd-eyebrow reveal">技术规格</p>
+        <h2 class="sd-h2 reveal">一步步拓展，<br><span class="sd-dim">逐渐完成以下功能</span></h2>
+      </header>
+
+      <dl class="sd-spec__list">
+        <div class="reveal"><dt>客户端</dt><dd>Electron + React，Windows 10 / 11，安装包与覆盖升级</dd></div>
+        <div class="reveal"><dt>本地服务</dt><dd>Fastify + SQLite，作品与参数保存在本机</dd></div>
+        <div class="reveal"><dt>云端</dt><dd>账号、审批、计费、设备绑定与用量记录</dd></div>
+        <div class="reveal"><dt>站点</dt><dd>官网与下载页，Nginx + HTTPS</dd></div>
+        <div class="reveal"><dt>运维</dt><dd>Docker Compose，日志、限流与安全加固</dd></div>
+        <div class="reveal"><dt>扩展</dt><dd>内置 MCP，大模型客户端可直接调用生图</dd></div>
+      </dl>
+
+      <p class="sd-spec__note reveal">需要的不只是写代码：安装包、账号、计费、内容安全、官网和运维，都在一个人的交付范围里。</p>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       底部 CTA
+       ==================================================================== -->
+  <section class="sd-cta" aria-labelledby="sd-cta-title">
+    <div class="sd-wrap">
+      <h2 id="sd-cta-title" class="reveal">有想法却苦恼不会开发？<br><span class="sd-shine">我与AI一起帮您搞定</span></h2>
+      <p class="reveal">欢迎邮件联系我：技术交流、开发指导，或有开发需求，都可以聊。</p>
+      <div class="sd-cta__acts reveal">
+        <a class="sd-pill" href="http://8.163.7.6/guangdian/" target="_blank" rel="noopener">
+          去官网看看光点 <span class="sd-pill__arrow" aria-hidden="true">↗</span>
+        </a>
+        <button class="sd-pill sd-pill--ghost" type="button" data-copy-email="2235126059@qq.com"
+                aria-label="复制邮箱 2235126059@qq.com">复制邮箱 · 聊聊需求</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div>
+        <p class="site-footer__title">合作说明</p>
+        <div class="site-footer__about">
+          <p>本平台仅作个人案例展示。</p>
+          <p>如有品牌营销视觉、网页开发、软件开发等商业合作意向，欢迎通过邮箱进行联络洽谈。</p>
+        </div>
+      </div>
+      <div>
+        <p class="site-footer__title">联系方式</p>
+        <ul class="site-footer__list">
+          <li><a href="https://mail.qq.com/" target="_blank" rel="noopener noreferrer">2235126059@qq.com</a></li>
+        </ul>
+        <p class="site-footer__note">欢迎对相关领域感兴趣的朋友通过邮箱进行交流探讨，期待您的来信。</p>
+      </div>
+      <div>
+        <p class="site-footer__title">研究/成果</p>
+        <ul class="site-footer__list">
+          <li><a href="design.html">平面设计</a></li>
+          <li><a href="ai-video.html">AI视频</a></li>
+          <li><a href="game.html">小游戏开发</a></li>
+          <li><a href="web.html">网页开发</a></li>
+          <li><a href="software.html">软件开发</a></li>
+          <li><a href="llm.html">大模型部署</a></li>
+          <li><a href="culture.html">文学馆</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>©<span id="year">2026</span> 本站作者保留所有权利 · 当前网站版本：<span class="site-ver">V2.7</span></span>
+      <span>本网站全部由个人开发</span>
+      <span>本站所有作品图片皆由作者任职期间创作与个人兴趣交流时所得</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js?v=20261109b"></script>
+<script src="assets/js/software.js?v=20261129v"></script>
+</body>
+</html>
